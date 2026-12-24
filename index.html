@@ -25,6 +25,13 @@ img{max-width:100%;height:auto;display:block;border:1px solid #333;border-radius
 .get{display:inline-block;background:#39ff14;color:#000;font-weight:700;font-size:1.25rem;padding:.9rem 1.6rem;border-radius:12px;text-decoration:none;margin:1rem 0 .25rem}
 .get:focus-visible{outline:3px solid #fff;outline-offset:3px}
 .shots{display:grid;grid-template-columns:repeat(3,1fr);gap:.75rem;margin-top:.75rem}
+.support{display:flex;flex-wrap:wrap;gap:1rem 1.25rem;align-items:center;border:2px solid #ffc400;border-radius:12px;padding:1.1rem;margin-top:2rem}
+.support img{width:96px;border:0;border-radius:0}
+.support div{flex:1 1 16rem}
+.support h2{color:#ffc400;margin:0}
+.support p{margin:.25rem 0 .75rem}
+.support a{display:inline-block;background:#ffc400;color:#000;font-weight:700;padding:.6rem 1.3rem;border-radius:10px;text-decoration:none;margin:0 .5rem .5rem 0}
+.support a:focus-visible{outline:3px solid #fff;outline-offset:3px}
 .note{border:2px solid #ffff00;border-radius:12px;padding:.25rem 1.1rem;margin-top:2.5rem}
 .note h2{margin-top:.75rem}
 small,code{color:#b5b5b5;font-size:.85rem;overflow-wrap:anywhere}
@@ -35,13 +42,22 @@ li{margin:.35rem 0}
 <main>
 <h1>Neon Clock Australia</h1>
 <p>Turn a spare phone or tablet into a bright neon clock you can read from across the room. With weather, and nearby fire incidents for NSW, Queensland, the ACT and Western Australia.</p>
-<p><a class="get" href="Neon-Clock-Australia-1.9.01.apk" download>Download for Android</a><br>
-<small>Free. No ads, no sign-up. Version 1.9.01, for Android 8 or newer.</small></p>
+<p><a class="get" href="Neon-Clock-Australia-1.9.02.apk" download>Download for Android</a><br>
+<small>Free. No ads, no sign-up. Version 1.9.02, for Android 8 or newer.</small></p>
 <img src="tablet-clock.png" width="1200" height="675" alt="The clock on a tablet, showing the time, date, weather and a three-day forecast in neon colours">
 <div class="shots">
 <img src="phone-clock.png" width="540" height="960" alt="The clock on a phone">
 <img src="phone-hazards.png" width="540" height="960" alt="A list of nearby hazards from the NSW Rural Fire Service">
-<img src="phone-settings.png" width="540" height="960" alt="The settings screen, with your location and twelve neon colours">
+<img src="phone-settings.png" width="540" height="960" alt="The settings screen, with the clock preview, start buttons and your location">
+</div>
+
+<div class="support">
+<img src="au-make-it.svg" width="96" height="96" alt="Au_Make_It">
+<div>
+<h2>Support the developer</h2>
+<p>Au_Make_It makes this app and gives it away, with no ads. If you like it, a donation helps. It's optional and doesn't unlock anything.</p>
+<a href="https://ko-fi.com/imagineering_au">Ko-fi</a><a href="https://buy.stripe.com/00wcN6bhXgj200Nb4fcZa00">Card (Stripe)</a>
+</div>
 </div>
 
 <h2>What it does</h2>
@@ -67,7 +83,7 @@ li{margin:.35rem 0}
 <li>Android may ask you to allow installs from your browser, because this app isn't from the Play Store. Allow it, then go back and tap <b>Install</b>.</li>
 <li>You can switch that permission off again afterwards.</li>
 </ol>
-<p>Only install it from this page. New versions will be posted here, because the app doesn't update itself. Version 1.9.01 installs over older versions and keeps your settings.</p>
+<p>Only install it from this page. New versions will be posted here, because the app doesn't update itself. Version 1.9.02 installs over older versions and keeps your settings.</p>
 
 <h2>Locking your device</h2>
 <p>"Start clock with device locked" can lock the screen for you if you allow it. Android calls this a "device admin app". Locking the screen is all the app can do with it, and it's optional: you can press the power button instead.</p>
@@ -92,7 +108,7 @@ li{margin:.35rem 0}
 <li>© State of Western Australia acting through the Department of Fire and Emergency Services. For current information go to <a href="https://www.emergency.wa.gov.au/">www.emergency.wa.gov.au</a>.</li>
 </ul>
 <p><a href="privacy.html">Privacy policy</a> · <a href="https://github.com/wpegley/Neon-Clock-NSW_Hazard/issues">Report a problem</a></p>
-<p><small>By Au_Make_It. To check your download, its SHA-256 is <code>d7cd64b8e4507d4ed3a21a5c2ca17d7b9269eacfafec1e8caa54fc0fd3e1ce18</code></small></p>
+<p><small>By Au_Make_It. To check your download, its SHA-256 is <code>4e9a70529769ceeb7b6d3551467382416060461482e622d61c271b48b46270d1</code></small></p>
 </main>
 </body>
 </html>
